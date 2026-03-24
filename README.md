@@ -1,5 +1,84 @@
-# 💫 About Me:
-# 👋 Hi, I'm Karthik  <br>### Senior DevOps Engineer | Cloud Platform | Kubernetes | Terraform<br><br>🚀 Senior DevOps Engineer with 7+ years of experience building scalable cloud platforms, automating infrastructure, and implementing enterprise CI/CD pipelines across Azure & AWS.<br><br>---<br><br>## 🧠 Platform Engineering & DevOps Focus<br>- Cloud Native Platform Engineering  <br>- Kubernetes (AKS) Architecture & Operations  <br>- Infrastructure as Code (Terraform)  <br>- Enterprise CI/CD Design (Azure DevOps, GitHub Actions)  <br>- GitOps & DevSecOps Practices  <br>- Observability & SRE (Prometheus, Grafana)  <br>- Multi-cloud Infrastructure (Azure + AWS)<br><br>---<br><br>## 🛠️ Tech Stack<br><br>### ☁️ Cloud<br>Azure<br>AWS<br><br>### 🚀 DevOps & CI/CD<br>Azure DevOps<br>GitHub Actions<br>Jenkins<br><br>### 📦 Containers & Orchestration<br>Docker<br>Kubernetes<br>Helm<br><br>### 🏗️ Infrastructure as Code<br>Terraform<br><br>### 📊 Monitoring & Observability<br>Prometheus<br>Grafana<br><br>### 💻 Scripting & OS<br>Python<br>Bash<br>Linux<br><br>---<br><br>## 🔥 Current Focus<br>- Kubernetes Platform Engineering<br>- Azure DevOps Enterprise Pipelines<br>- Terraform Reusable Modules<br>- GitOps Implementation (ArgoCD)<br>- DevSecOps Automation<br>- SRE & Reliability Engineering<br><br>---<br><br>## 📈 GitHub Stats<br>GitHub Stats<br><br>## 🔥 Streak Stats<br>GitHub Streak<br><br>## 📊 Top Languages<br>Top Langs<br><br>---<br><br>## 🧩 DevOps Activity Graph<br>Activity Graph<br><br>---<br><br>## 🌐 Connect With Me<br>- LinkedIn: https://www.linkedin.com/in/karthik-m-n-b30617148/<br>- Email: malayanurkarthik0@gmail.com<br><br>---<br><br>⭐ Building Scalable Cloud Platforms | Automating Everything | DevOps → Platform Engineeri
+# 👋 Hi, I'm Karthik  
+### Senior DevOps Engineer | Cloud Platform | Kubernetes | Terraform
+
+🚀 Senior DevOps Engineer with 7+ years of experience building scalable cloud platforms, automating infrastructure, and implementing enterprise CI/CD pipelines across Azure & AWS.
+
+---
+
+## 🧠 Platform Engineering & DevOps Focus
+- Cloud Native Platform Engineering  
+- Kubernetes (AKS) Architecture & Operations  
+- Infrastructure as Code (Terraform)  
+- Enterprise CI/CD Design (Azure DevOps, GitHub Actions)  
+- GitOps & DevSecOps Practices  
+- Observability & SRE (Prometheus, Grafana)  
+- Multi-cloud Infrastructure (Azure + AWS)
+
+---
+
+## 🛠️ Tech Stack
+
+### ☁️ Cloud
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+### 🚀 DevOps & CI/CD
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+
+### 📦 Containers & Orchestration
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+
+### 🏗️ Infrastructure as Code
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+
+### 📊 Monitoring & Observability
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+
+### 💻 Scripting & OS
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## 🔥 Current Focus
+- Kubernetes Platform Engineering
+- Azure DevOps Enterprise Pipelines
+- Terraform Reusable Modules
+- GitOps Implementation (ArgoCD)
+- DevSecOps Automation
+- SRE & Reliability Engineering
+
+---
+
+## 📈 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+## 🔥 Streak Stats
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight)
+
+## 📊 Top Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+---
+
+## 🧩 DevOps Activity Graph
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact)
+
+---
+
+## 🌐 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN
+- Email: malayanurkarthik0@gmail.com
+
+---
+
+⭐ Building Scalable Cloud Platforms | Automating Everything | DevOps → Platform Engineering
 
 
 ## 🌐 Socials:
