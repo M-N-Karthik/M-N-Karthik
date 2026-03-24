@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# 👋 Hi, I'm Karthik  <br>### Senior DevOps Engineer | Cloud Platform | Kubernetes | Terraform<br><br>🚀 Senior DevOps Engineer with 7+ years of experience building scalable cloud platforms, automating infrastructure, and implementing enterprise CI/CD pipelines across Azure & AWS.<br><br>---<br><br>## 🧠 Platform Engineering & DevOps Focus<br>- Cloud Native Platform Engineering  <br>- Kubernetes (AKS) Architecture & Operations  <br>- Infrastructure as Code (Terraform)  <br>- Enterprise CI/CD Design (Azure DevOps, GitHub Actions)  <br>- GitOps & DevSecOps Practices  <br>- Observability & SRE (Prometheus, Grafana)  <br>- Multi-cloud Infrastructure (Azure + AWS)<br><br>---<br><br>## 🛠️ Tech Stack<br><br>### ☁️ Cloud<br>Azure<br>AWS<br><br>### 🚀 DevOps & CI/CD<br>Azure DevOps<br>GitHub Actions<br>Jenkins<br><br>### 📦 Containers & Orchestration<br>Docker<br>Kubernetes<br>Helm<br><br>### 🏗️ Infrastructure as Code<br>Terraform<br><br>### 📊 Monitoring & Observability<br>Prometheus<br>Grafana<br><br>### 💻 Scripting & OS<br>Python<br>Bash<br>Linux<br><br>---<br><br>## 🔥 Current Focus<br>- Kubernetes Platform Engineering<br>- Azure DevOps Enterprise Pipelines<br>- Terraform Reusable Modules<br>- GitOps Implementation (ArgoCD)<br>- DevSecOps Automation<br>- SRE & Reliability Engineering<br><br>---<br><br>## 📈 GitHub Stats<br>GitHub Stats<br><br>## 🔥 Streak Stats<br>GitHub Streak<br><br>## 📊 Top Languages<br>Top Langs<br><br>---<br><br>## 🧩 DevOps Activity Graph<br>Activity Graph<br><br>---<br><br>## 🌐 Connect With Me<br>- LinkedIn: https://www.linkedin.com/in/karthik-m-n-b30617148/<br>- Email: malayanurkarthik0@gmail.com<br><br>---<br><br>⭐ Building Scalable Cloud Platforms | Automating Everything | DevOps → Platform Engineeri
 
-<!--
-**M-N-Karthik/M-N-Karthik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/karthik-m-n-b30617148/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:malayanurkarthik0@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=M-N-Karthik&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=M-N-Karthik&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=M-N-Karthik&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+
+---
+[![](https://visitcount.itsvg.in/api?id=M-N-Karthik&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
